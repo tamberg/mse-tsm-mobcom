@@ -14,4 +14,4 @@ Presentation|Start|Setup|Talk|Video|Team
  | |14:00|15'|_Break_
 14.12.2026|14:15|5'|8'|2'|D
 14.12.2026|14:30|5'|8'|2'|E
- | |14:30|15'|_Wrap-up_
+ | |14:45|5'|_Wrap-up_
